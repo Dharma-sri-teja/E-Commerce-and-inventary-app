@@ -1,0 +1,15 @@
+spring:
+  jpa:
+    properties:
+      hibernate:
+        format_sql: true
+
+app:
+  seed:
+    demo-users: true
+
+logging:
+  level:
+    root: INFO
+    com.kestrelcommerce.platform: DEBUG
+    org.springframework.security: INFO

@@ -1,0 +1,15 @@
+spring:
+  jpa:
+    show-sql: false
+
+app:
+  seed:
+    demo-users: false
+
+logging:
+  structured:
+    format:
+      console: logstash
+  level:
+    root: INFO
+    com.kestrelcommerce.platform: INFO
